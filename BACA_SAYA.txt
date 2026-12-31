@@ -1,0 +1,9 @@
+CARA MENJALANKAN (XAMPP)
+1. Ekstrak folder uji_hibrida ke C:\xampp\htdocs\ (timpa yang lama).
+2. Start Apache dan MySQL.
+3. phpMyAdmin > Import > database.sql  (WAJIB diimpor ulang: ada kolom baru).
+4. Buka http://localhost/uji_hibrida/ lalu tekan Ctrl+F5.
+
+CATATAN
+- Enkripsi memakai kunci_publik.json, dekripsi memakai kunci_privat.json.
+- Data uji performa: teks ASCII acak, 1 KB = 1.024 byte.
